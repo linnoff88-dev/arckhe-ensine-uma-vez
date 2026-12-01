@@ -1,8 +1,8 @@
-[![arckhe-ensine-uma-vez — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ensine-uma-vez/)
+[![arckhe-ensine-uma-vez — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ensine-uma-vez/guia/index.html)
 
 # Ensine Uma Vez
 
-[![Ensine Uma Vez](guia/assets/banner-pt.jpg)](https://linnoff88-dev.github.io/arckhe-ensine-uma-vez/guia/)
+[![Ensine Uma Vez](guia/assets/banner-pt.jpg)](https://linnoff88-dev.github.io/arckhe-ensine-uma-vez/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇬🇧 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@
 
 Ensine Uma Vez é um kit para transformar uma conversa que deu certo em um procedimento que a IA consegue repetir. Serve para quem ainda explica a mesma tarefa toda semana e quer começar a delegá-la. Você guarda as correções, testa o procedimento com um novo caso e decide quando pode parar de revisar cada entrega. Use com Claude Code ou Codex e uma tarefa que você já conseguiu fazer junto com a IA.
 
-[Passo a passo](https://linnoff88-dev.github.io/arckhe-ensine-uma-vez/guia/)
+[Passo a passo](https://linnoff88-dev.github.io/arckhe-ensine-uma-vez/guia/index.html)
 
 ## A escada de autonomia
 
