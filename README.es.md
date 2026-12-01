@@ -24,7 +24,7 @@ Clasifica la tarea según lo que puede hacer hoy. Empieza con una rutina pequeñ
 
 ## Instalación técnica
 
-Abre la carpeta de este kit en Claude Code o Codex. Empieza pidiéndole que lea `skill/ensine-uma-vez/SKILL.md` y `exemplos/conversa-aprovada.md`, y que cree un procedimiento para el ejemplo. Para usarlo con tu trabajo, indícale la conversación y la entrega aprobada que están en tu propia carpeta. Puedes usar la skill directamente desde el archivo o copiarla a la carpeta de skills del agente.
+Abre la carpeta de este kit en Claude Code o Codex. Empieza pidiéndole que lea `skill/arckhe-ensine-uma-vez/SKILL.md` y `exemplos/conversa-aprovada.md`, y que cree un procedimiento para el ejemplo. Para usarlo con tu trabajo, indícale la conversación y la entrega aprobada que están en tu propia carpeta. Puedes usar la skill directamente desde el archivo o copiarla a la carpeta de skills del agente.
 
 El ensayo determinista usa Python 3 y datos ficticios. Observa la salida de cada nivel y comprueba que el tercer comando devuelve el código 2 y registra un aviso local, sin publicar ni enviar mensajes.
 

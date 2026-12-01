@@ -24,7 +24,7 @@ Classify the task by what it can do today. Start with a small routine, such as t
 
 ## Technical setup
 
-Open this kit’s folder in Claude Code or Codex. Start by asking it to read `skill/ensine-uma-vez/SKILL.md` and `exemplos/conversa-aprovada.md`, then create a procedure for the example. To use it with your own work, point to the conversation and approved deliverable in your own folder. You can use the skill directly from the file or copy it into the agent’s skills folder.
+Open this kit’s folder in Claude Code or Codex. Start by asking it to read `skill/arckhe-ensine-uma-vez/SKILL.md` and `exemplos/conversa-aprovada.md`, then create a procedure for the example. To use it with your own work, point to the conversation and approved deliverable in your own folder. You can use the skill directly from the file or copy it into the agent’s skills folder.
 
 The deterministic trial uses Python 3 and fictional data. Check the output at each level and confirm that the third command returns code 2 and records a local alert without publishing or sending messages.
 

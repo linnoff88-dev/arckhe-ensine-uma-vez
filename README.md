@@ -1,8 +1,8 @@
 # Ensine Uma Vez
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -30,7 +30,7 @@ Classifique a tarefa pelo que ela consegue fazer hoje. Comece com uma rotina peq
 
 ## InstalaêÂ§êÂ£o têÂ©cnica
 
-Abra a pasta deste kit no Claude Code ou no Codex. Comece pedindo para ler `skill/ensine-uma-vez/SKILL.md` e `exemplos/conversa-aprovada.md` e criar um procedimento para o exemplo. Para usar com seu trabalho, aponte para a conversa e a entrega aprovada na sua prêÂ³pria pasta. A skill pode ser usada diretamente pelo arquivo ou copiada para a pasta de skills do agente.
+Abra a pasta deste kit no Claude Code ou no Codex. Comece pedindo para ler `skill/arckhe-ensine-uma-vez/SKILL.md` e `exemplos/conversa-aprovada.md` e criar um procedimento para o exemplo. Para usar com seu trabalho, aponte para a conversa e a entrega aprovada na sua prêÂ³pria pasta. A skill pode ser usada diretamente pelo arquivo ou copiada para a pasta de skills do agente.
 
 O ensaio determinêÂ­stico usa Python 3 e dados fictêÂ­cios. Observe a saêÂ­da em cada nêÂ­vel e confira que o terceiro comando retorna cêÂ³digo 2 e registra um aviso local, sem publicar nem enviar mensagens.
 
@@ -45,6 +45,6 @@ O exemplo reproduz a regra de verificaêÂ§êÂ£o previamente definida. Um
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
