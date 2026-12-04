@@ -1,6 +1,6 @@
 # Ensine Uma Vez
 
-[![Ensine Uma Vez](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ensine-uma-vez/
+[![Ensine Uma Vez](https://linnoff88-dev.github.io/arckhe-ensine-uma-vez/guia/)](https://linnoff88-dev.github.io/arckhe-ensine-uma-vez/
 
 **🇧🇷 [Português](README.md) · 🇬🇧 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
